@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#17131a">
+  <title>Arcadie de Niche | Private Presentation</title>
+  <meta name="description" content="A private Milan Fashion Week presentation by GDA Event Studio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Italiana&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#17131a;--ivory:#f6f1e8;--gold:#d5b987;--muted:#c7b9b9}
+    *{box-sizing:border-box}html,body{margin:0;min-height:100%}body{background:var(--ink);color:var(--ivory);font:400 16px/1.6 "DM Sans",Arial,sans-serif}
+    .landing{min-height:100svh;display:grid;grid-template-columns:52% 48%;position:relative;overflow:hidden}.landing:after{content:"";position:absolute;inset:20px;border:1px solid rgba(235,218,188,.26);pointer-events:none;z-index:3}
+    .photo{position:relative;min-height:100svh;background:#27202b}.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.62) brightness(.76)}.photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(23,19,26,.42),transparent 70%)}
+    .content{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:space-between;padding:49px clamp(36px,6.3vw,110px) 57px;background:radial-gradient(circle at 0% 50%,#34212c,#17131a 62%)}
+    .studio{display:flex;align-items:baseline;gap:12px;font-size:12px;letter-spacing:.21em;font-weight:600}.studio b{font:400 36px/.8 "Italiana",Didot,Georgia,serif;letter-spacing:-.03em}.intro{margin:50px 0}.eyebrow,.footnote{font-size:12px;letter-spacing:.2em;font-weight:600;text-transform:uppercase;color:var(--gold)}
+    h1{font:400 clamp(66px,7vw,119px)/.85 "Italiana",Didot,Georgia,serif;letter-spacing:-.05em;margin:28px 0 25px}h1 em{font-weight:400;color:var(--gold)}.intro p{max-width:530px;font-size:17px;color:#d9cbd0;line-height:1.75}
+    form{margin-top:42px;max-width:430px}label{display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:#d7c7c8;margin-bottom:12px}.input-row{display:flex;border-bottom:1px solid rgba(246,241,232,.62)}input{width:100%;border:0;outline:0;background:transparent;color:var(--ivory);font-size:18px;padding:13px 0}input::placeholder{color:#8f8188}.toggle{border:0;background:transparent;color:#d4bd9b;cursor:pointer;font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:0 6px}.enter{margin-top:24px;padding:15px 25px;background:var(--gold);color:#20171e;border:1px solid var(--gold);cursor:pointer;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;transition:background .2s,color .2s}.enter:hover{background:transparent;color:var(--gold)}.enter:disabled{opacity:.6;cursor:wait}.status{min-height:27px;font-size:13px;color:#ecd1c1;margin-top:12px}input[aria-invalid="true"]{color:#ffd4ca}
+    .photo-caption{position:absolute;bottom:48px;right:43px;z-index:2;color:#fff4e8;font-size:12px;letter-spacing:.17em;font-weight:600;text-align:right}.photo-caption span{display:block;color:#ecd6b0;margin-bottom:4px}.photo-caption small{display:block;margin-top:12px;font-size:11px;letter-spacing:.04em;font-weight:400}.footnote{color:#a99aa0}.footnote a{color:#d8c8a9;text-underline-offset:4px}
+    @media(max-width:850px){.landing{grid-template-columns:1fr}.photo{position:absolute;inset:0;opacity:.3}.photo:after{background:rgba(23,19,26,.62)}.content{background:linear-gradient(90deg,rgba(23,19,26,.92),rgba(23,19,26,.55));min-height:100svh;padding:39px 45px 45px}.photo-caption{display:none}}
+    @media(max-width:550px){.landing:after{inset:10px}.content{padding:30px 28px 40px}.studio b{font-size:29px}.studio{font-size:10px}.intro{margin:65px 0 40px}h1{font-size:clamp(67px,17vw,95px)}.intro p{font-size:16px}.eyebrow,.footnote{font-size:10px}.enter{width:100%}}
+  </style>
+</head>
+<body>
+  <main class="landing">
+    <div class="content">
+      <div class="studio"><b>GDA</b><span>EVENT STUDIO</span></div>
+      <div class="intro">
+        <div class="eyebrow">A PRIVATE PRESENTATION &nbsp; / &nbsp; MILAN FASHION WEEK</div>
+        <h1>Arcadie<br><em>in Milan.</em></h1>
+        <p>A French fragrance. A rare invitation. Three exclusive Milan settings, selected for the moment the fragrance meets the city.</p>
+        <form id="gate" autocomplete="off">
+          <label for="password">Your private access</label>
+          <div class="input-row"><input id="password" name="password" type="password" placeholder="Enter password" required autocomplete="off" spellcheck="false"><button id="toggle" class="toggle" type="button" aria-pressed="false" aria-label="Show password">Show</button></div>
+          <button id="enter" class="enter" type="submit">Enter the presentation</button>
+          <div id="status" class="status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+      <div class="footnote">CURATED BY GDA EVENT STUDIO &nbsp; · &nbsp; <a href="https://gda-eventstudio.it" target="_blank" rel="noreferrer">gda-eventstudio.it</a></div>
+    </div>
+    <div class="photo"><img src="https://cdn.fstoppers.com/photos/194762/11/17/c30f0a964bda9fcd36e67c93e341dbc0.jpg" alt="The Duomo and Galleria in Milan at dusk"><div class="photo-caption"><span>PARISIAN SENSIBILITY · MILANESE STAGE</span>FEBRUARY 2027<small>Image: <a href="https://fstoppers.com/media/896376" target="_blank" rel="noreferrer">Nico Trinkhaus / Fstoppers</a></small></div></div>
+  </main>
+  <script src="./gate.js" defer></script>
+</body>
+</html>
