@@ -1,0 +1,8 @@
+html { scroll-padding-top: 104px; }
+.topbar { position: fixed; background: #19151c; color: #fff8f1; }
+@media (max-width: 700px) {
+  .topbar { flex-direction: column; justify-content: center; gap: 8px; }
+  .topbar nav { max-width: 100%; overflow-x: auto; }
+  .topbar nav a { white-space: nowrap; padding: 5px 0; }
+  html { scroll-padding-top: 84px; }
+}
